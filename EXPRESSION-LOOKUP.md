@@ -7,7 +7,7 @@
 
 依溝通目的分類，同一表達放在最直接的需求下。新增時先找現有分類，確實有新用途再擴充。
 
-[溝通與確認](#溝通與確認) · [功能與範圍](#功能與範圍) · [評估與改進](#評估與改進) · [思考與規劃](#思考與規劃) · [因果與影響](#因果與影響) · [風險與限制](#風險與限制) · [狀態變化](#狀態變化) · [物品描述](#物品描述)
+[溝通與確認](#溝通與確認) · [功能與範圍](#功能與範圍) · [評估與改進](#評估與改進) · [思考與規劃](#思考與規劃) · [因果與影響](#因果與影響) · [風險與限制](#風險與限制) · [狀態變化](#狀態變化) · [物品描述](#物品描述) · [日常家務與頻率](#日常家務與頻率)
 
 ## 溝通與確認
 
@@ -96,3 +96,11 @@
 | 沒有刮痕 | have no scratches | The screen has no scratches. | [like new](entries/009-like-new.md) |
 | 看起來像新的 | look like new | The camera still looks like new. | [like new](entries/009-like-new.md) |
 | 運作起來像新的 | work like new | My old laptop still works like new. | [like new](entries/009-like-new.md) |
+
+## 日常家務與頻率
+
+| 我想表達 | 可取用的英文 | 例句 | 詳細筆記 |
+| --- | --- | --- | --- |
+| 洗碗 | do the washing up（美式常說 do the dishes） | I'll cook if you do the washing up. | [do the washing up](entries/037-do-the-washing-up.md) |
+| 對髒亂或噪音等的容忍度高 | have a high threshold for + N | I have a high threshold for noise. | [have a high threshold for](entries/038-have-a-high-threshold-for.md) |
+| 幽默地說自己只在特別日子才做某事 | on special occasions | How often do I bake? On special occasions. | [on special occasions](entries/039-on-special-occasions.md) |

@@ -40,3 +40,6 @@
 | 034 | [ratification](entries/034-ratification.md) | 正式批准、認可；依語境可指追認 | 工作與協作 | 工作與經濟、社會與公共政策 | 待確認 |
 | 035 | [account for](entries/035-account-for.md) | 解釋、是……的原因；占比；納入計算或規劃 | 思考與決策 | 工作與經濟、社會與公共政策、教育與校園 | 待確認 |
 | 036 | [crowd out](entries/036-crowd-out.md) | 擠掉、排擠其他人事物的空間或機會 | 思考與決策 | 工作與經濟、健康與心理、環境與自然 | 待確認 |
+| 037 | [do the washing up](entries/037-do-the-washing-up.md) | 洗碗；英式說法，美式常說 do the dishes | 日常生活 | — | 待確認 |
+| 038 | [have a high threshold for](entries/038-have-a-high-threshold-for.md) | 對某事容忍度高；threshold 指開始有感覺的臨界點 | 情緒與心理 | 健康與心理 | 待確認 |
+| 039 | [on special occasions](entries/039-on-special-occasions.md) | 在特殊場合；回答頻率時可幽默暗示很少做 | 日常生活 | — | 待確認 |
