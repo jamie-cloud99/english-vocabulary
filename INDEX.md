@@ -43,3 +43,16 @@
 | 037 | [do the washing up](entries/037-do-the-washing-up.md) | 洗碗；英式說法，美式常說 do the dishes | 日常生活 | — | 待確認 |
 | 038 | [have a high threshold for](entries/038-have-a-high-threshold-for.md) | 對某事容忍度高；threshold 指開始有感覺的臨界點 | 情緒與心理 | 健康與心理 | 待確認 |
 | 039 | [on special occasions](entries/039-on-special-occasions.md) | 在特殊場合；回答頻率時可幽默暗示很少做 | 日常生活 | — | 待確認 |
+| 040 | [domestic chores](entries/040-domestic-chores.md) | 家務；家裡必須做的瑣事 | 日常生活 | 社會與公共政策 | 待確認 |
+| 041 | [have an aversion to](entries/041-aversion-to.md) | 對某事極為反感、強烈厭惡 | 情緒與心理 | 健康與心理 | 待確認 |
+| 042 | [do the minimum](entries/042-do-the-bare-minimum.md) | 只做最低限度；做到剛好夠用 | 工作與協作 | 工作與經濟、教育與校園 | 待確認 |
+| 043 | [get by](entries/043-get-by.md) | 勉強過活；勉強應付、度過 | 日常生活 | 工作與經濟 | 待確認 |
+| 044 | [no bad thing](entries/044-no-bad-thing.md) | 不是壞事；其實是件好事（輕描淡寫） | 思考與決策 | — | 待確認 |
+| 045 | [gendered](entries/045-gendered.md) | 帶有性別色彩的；與特定性別綁定的 | 社會與知識 | 社會與公共政策、文化與歷史 | 待確認 |
+| 046 | [give and take](entries/046-give-and-take.md) | 互相讓步、彼此遷就；妥協 | 人際與溝通 | 社會與公共政策 | 待確認 |
+| 047 | [earning capacity](entries/047-earning-capacity.md) | 賺錢能力；收入潛力 | 工作與協作 | 工作與經濟 | 待確認 |
+| 048 | [pull your weight](entries/048-pull-your-weight.md) | 盡自己的本分；做好自己該做的份 | 工作與協作 | 工作與經濟 | 待確認 |
+| 049 | [do your fair share of](entries/049-do-your-fair-share.md) | 做自己該分擔的那一份 | 人際與溝通 | 社會與公共政策 | 待確認 |
+| 050 | [take turns](entries/050-take-turns.md) | 輪流做某事 | 人際與溝通 | — | 待確認 |
+| 051 | [tidy up](entries/051-tidy-up.md) | 整理、收拾環境 | 日常生活 | — | 待確認 |
+| 052 | [division of labor](entries/052-division-of-labor.md) | 分工；工作如何分配給不同人 | 工作與協作 | 工作與經濟、社會與公共政策 | 待確認 |

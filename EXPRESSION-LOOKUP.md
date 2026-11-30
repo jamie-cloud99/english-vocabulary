@@ -104,3 +104,26 @@
 | 洗碗 | do the washing up（美式常說 do the dishes） | I'll cook if you do the washing up. | [do the washing up](entries/037-do-the-washing-up.md) |
 | 對髒亂或噪音等的容忍度高 | have a high threshold for + N | I have a high threshold for noise. | [have a high threshold for](entries/038-have-a-high-threshold-for.md) |
 | 幽默地說自己只在特別日子才做某事 | on special occasions | How often do I bake? On special occasions. | [on special occasions](entries/039-on-special-occasions.md) |
+| 家務 | domestic chores / do the chores | Splitting domestic chores fairly can prevent arguments. | [domestic chores](entries/040-domestic-chores.md) |
+| 對某事極為反感 | have an aversion to + N | She has an aversion to crowded places. | [have an aversion to](entries/041-aversion-to.md) |
+| 只做最低限度 | do the (bare) minimum | I only did the bare minimum for that class. | [do the minimum](entries/042-do-the-bare-minimum.md) |
+| 勉強過活、勉強應付 | get by (on / with / in) | It's hard to get by on one income. | [get by](entries/043-get-by.md) |
+| 輕描淡寫地說這其實是好事 | It's no bad thing. | Taking a break now and then is no bad thing. | [no bad thing](entries/044-no-bad-thing.md) |
+| 某事與特定性別綁定 | gendered + N | Childcare is still seen as a gendered responsibility. | [gendered](entries/045-gendered.md) |
+| 彼此讓步 | a bit of give and take | Teamwork is all about give and take. | [give and take](entries/046-give-and-take.md) |
+| 賺錢能力 | earning capacity | Training helps increase your earning capacity. | [earning capacity](entries/047-earning-capacity.md) |
+| 要求別人盡本分 | pull your weight | Everyone in the house needs to pull their weight. | [pull your weight](entries/048-pull-your-weight.md) |
+| 做公平分到的份 | do your fair share of + N | Roommates should do their fair share of the cleaning. | [do your fair share of](entries/049-do-your-fair-share.md) |
+| 輪流做某事 | take turns + V-ing | We take turns washing the dishes. | [take turns](entries/050-take-turns.md) |
+| 簡單整理收拾 | tidy up / tidy it up | Let's tidy up before the guests arrive. | [tidy up](entries/051-tidy-up.md) |
+| 家務或工作分工 | a clear division of labor | We need a clearer division of labor at home. | [division of labor](entries/052-division-of-labor.md) |
+| 倒垃圾 | take out the trash（英式 put the rubbish out） | I take out the trash every Monday. | 本次家務主題補充 |
+| 洗衣服 | do the laundry | I do the laundry on weekends. | 本次家務主題補充 |
+| 把碗盤放進洗碗機 | load the dishwasher | Can you load the dishwasher after dinner? | 本次家務主題補充 |
+| 收拾餐桌 | clear the table | The kids clear the table after meals. | 本次家務主題補充 |
+| 用吸塵器吸地 | vacuum the floor | I vacuum the floor twice a week. | 本次家務主題補充 |
+| 擦拭表面 | wipe down the counters | Wipe down the counters when you're done. | 本次家務主題補充 |
+| 家裡很亂 | The place is a mess. | The place is a mess; let's tidy up. | 本次家務主題補充 |
+| 我來負責某件家務 | I'll take care of + N / I'll handle + N | I'll take care of the cooking this week. | 本次家務主題補充 |
+| 提議重新分配家務 | Can we split the chores more evenly? | Can we split the chores more evenly? | 本次家務主題補充 |
+| 把某事拖著不做 | put off + V-ing | I keep putting off cleaning the bathroom. | 本次家務主題補充 |
