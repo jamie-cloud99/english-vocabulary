@@ -56,3 +56,12 @@
 | 050 | [take turns](entries/050-take-turns.md) | 輪流做某事 | 人際與溝通 | — | 待確認 |
 | 051 | [tidy up](entries/051-tidy-up.md) | 整理、收拾環境 | 日常生活 | — | 待確認 |
 | 052 | [division of labor](entries/052-division-of-labor.md) | 分工；工作如何分配給不同人 | 工作與協作 | 工作與經濟、社會與公共政策 | 待確認 |
+| 053 | [disruption](entries/053-disruption.md) | 中斷、擾亂；打斷事情正常進行的干擾 | 社會與知識 | 教育與校園、工作與經濟、社會與公共政策 | 待確認 |
+| 054 | [the elephant in the room](entries/054-the-elephant-in-the-room.md) | 大家心知肚明卻沒人提的明顯問題 | 人際與溝通 | 社會與公共政策 | 待確認 |
+| 055 | [deteriorate](entries/055-deteriorate.md) | 惡化、變差；品質或狀況逐漸下降 | 社會與知識 | 健康與心理、教育與校園、環境與自然 | 待確認 |
+| 056 | [steep drop](entries/056-steep-drop.md) | 大幅下跌、驟降 | 社會與知識 | 工作與經濟、教育與校園 | 待確認 |
+| 057 | [blanket ban](entries/057-blanket-ban.md) | 全面禁止；沒有例外的一刀切禁令 | 社會與知識 | 社會與公共政策、教育與校園 | 待確認 |
+| 058 | [scroll](entries/058-scroll.md) | 滑動瀏覽螢幕；漫無目的地滑網頁或貼文 | 日常生活 | 科技與媒體、健康與心理 | 待確認 |
+| 059 | [How do you find + N?](entries/059-how-do-you-find.md) | 你覺得……怎麼樣？；問對方對某事的感受（英式） | 人際與溝通 | — | 待確認 |
+| 060 | [I'm afraid](entries/060-im-afraid.md) | 恐怕……；委婉告知壞消息或拒絕 | 人際與溝通 | — | 待確認 |
+| 061 | [point out](entries/061-point-out.md) | 指出（某個事實或問題）；與 point to 區分 | 人際與溝通 | 教育與校園、工作與經濟 | 待確認 |

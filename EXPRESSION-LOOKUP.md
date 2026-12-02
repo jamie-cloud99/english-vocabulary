@@ -7,7 +7,7 @@
 
 依溝通目的分類，同一表達放在最直接的需求下。新增時先找現有分類，確實有新用途再擴充。
 
-[溝通與確認](#溝通與確認) · [功能與範圍](#功能與範圍) · [評估與改進](#評估與改進) · [思考與規劃](#思考與規劃) · [因果與影響](#因果與影響) · [風險與限制](#風險與限制) · [狀態變化](#狀態變化) · [物品描述](#物品描述) · [日常家務與頻率](#日常家務與頻率)
+[溝通與確認](#溝通與確認) · [功能與範圍](#功能與範圍) · [評估與改進](#評估與改進) · [思考與規劃](#思考與規劃) · [因果與影響](#因果與影響) · [風險與限制](#風險與限制) · [狀態變化](#狀態變化) · [物品描述](#物品描述) · [日常家務與頻率](#日常家務與頻率) · [趨勢與政策討論](#趨勢與政策討論) · [口語聊天與討論](#口語聊天與討論)
 
 ## 溝通與確認
 
@@ -127,3 +127,41 @@
 | 我來負責某件家務 | I'll take care of + N / I'll handle + N | I'll take care of the cooking this week. | 本次家務主題補充 |
 | 提議重新分配家務 | Can we split the chores more evenly? | Can we split the chores more evenly? | 本次家務主題補充 |
 | 把某事拖著不做 | put off + V-ing | I keep putting off cleaning the bathroom. | 本次家務主題補充 |
+
+## 趨勢與政策討論
+
+| 我想表達 | 可取用的英文 | 例句 | 詳細筆記 |
+| --- | --- | --- | --- |
+| 事情被打亂或中斷 | cause disruption to + N | The storm caused major disruption to train services. | [disruption](entries/053-disruption.md) |
+| 點出大家都避而不談的問題 | the elephant in the room | Let's address the elephant in the room: we're over budget. | [the elephant in the room](entries/054-the-elephant-in-the-room.md) |
+| 狀況逐漸惡化 | deteriorate / a deterioration in + N | His health began to deteriorate last winter. | [deteriorate](entries/055-deteriorate.md) |
+| 描述數據大幅下滑 | a steep drop in + N | There was a steep drop in sales last quarter. | [steep drop](entries/056-steep-drop.md) |
+| 全面禁止、沒有例外 | put a blanket ban on + N | The school put a blanket ban on phones. | [blanket ban](entries/057-blanket-ban.md) |
+| 漫無目的地滑手機 | scroll through + N / keep scrolling | I scrolled through my feed for an hour. | [scroll](entries/058-scroll.md) |
+
+## 口語聊天與討論
+
+| 我想表達 | 可取用的英文 | 例句 | 詳細筆記 |
+| --- | --- | --- | --- |
+| 開啟話題 | Let's talk about + N | Let's talk about test scores. | BBC 6 Minute English 節目補充 |
+| 轉換話題 | Speaking of + N, ... | Speaking of tests, here's our quiz question. | BBC 6 Minute English 節目補充 |
+| 覺得某人事物出了狀況 | Something is going on with + N | Something is going on with my laptop. | BBC 6 Minute English 節目補充 |
+| 先假設某個前提 | Let's assume (that) + 子句 | Let's assume that most families are different. | BBC 6 Minute English 節目補充 |
+| 問對方感受 | How do you find + N? | How do you find your new job? | [How do you find](entries/059-how-do-you-find.md) |
+| 問頻率 | How often do you + V? | How often do you do the washing up? | BBC 6 Minute English 節目補充 |
+| 請對方多說明 | Can you explain a bit more? | Can you explain a bit more about the plan? | BBC 6 Minute English 節目補充 |
+| 追問原因 | So, what is going on? Why ...? | So, what is going on? Why are the scores going down? | BBC 6 Minute English 節目補充 |
+| 先認同再轉折 | I suppose you're right, but ... | I suppose you're right, but it's still expensive. | BBC 6 Minute English 節目補充 |
+| 表示不擅長 | I'm not very good at + N / V-ing | I'm not very good at cooking. | BBC 6 Minute English 節目補充 |
+| 表示沒把握 | I'm not feeling too confident about this one. | I'm not feeling too confident about this one. | BBC 6 Minute English 節目補充 |
+| 做出選擇 | I'm going to go with + N | I'm going to go with option b. | BBC 6 Minute English 節目補充 |
+| 表態站在某人那邊 | I'm with + someone | Just don't include me, I'm with Sarah. | BBC 6 Minute English 節目補充 |
+| 說這很複雜 | Well, it's complicated. | Well, it's complicated. | BBC 6 Minute English 節目補充 |
+| 委婉告知壞消息 | I'm afraid + 子句 | I'm afraid we're fully booked tonight. | [I'm afraid](entries/060-im-afraid.md) |
+| 引述理論 | The theory is that + 子句 | The theory is that screens affect reading. | BBC 6 Minute English 節目補充 |
+| 引述證據 | Other evidence suggests that + 子句 | Other evidence suggests that screens aren't the problem. | BBC 6 Minute English 節目補充 |
+| 指出事實或原因 | point out that / point to + N | Critics point out that the plan is too expensive. | [point out](entries/061-point-out.md) |
+| 提醒對方前面說過的 | You mentioned that + 子句, but ... | You mentioned that scores fell before Covid, but ... | BBC 6 Minute English 節目補充 |
+| 附和對方 | You know what? Me too. | You know what? Me too. | BBC 6 Minute English 節目補充 |
+| 接受對方說法 | Fair enough. | Fair enough, that makes sense. | 補充，非節目原句 |
+| 稱讚對方的觀點 | That's a good point. | That's a good point. | 補充，非節目原句 |
